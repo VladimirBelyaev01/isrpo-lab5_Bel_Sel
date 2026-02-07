@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <h1>Визитка студента</h1>
+      <nav>
+        <a href="#about">Главная</a> | <a href="#skills">Навыки</a> |
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>Обо мне</h2>
+        <img
+          src="https://i.pinimg.com/736x/9f/e4/f8/9fe4f89f74e03a036856880e8a93f450.jpg"
+          alt="Фотография студента"
+          width="200"
+          height="200"
+        />
+        <p><strong>ФИО:</strong> Селиванов Павел Алексеевич</p>
+        <p><strong>ФИО:</strong> Беляев Владимир Александрович</p>
+        <p><strong>Группа:</strong> ИСП-233</p>
+        <p><strong>Краткое описание о нас:</strong> Начинающие программисты</p>
+      </section>
+
+      <section id="skills">
+        <h2>Мои навыки</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS (базовое)</li>
+          <li>Git</li>
+          <li>VS Code</li>
+          <li>Markdown</li>
+          <li>C#</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Связаться со мной</h2>
+        <form>
+          <label for="name">Имя:</label><br />
+          <input type="text" id="name" name="name" placeholder="Введите имя" /><br /><br />
+
+          <label for="message">Сообщение:</label><br />
+          <textarea id="message" name="message" rows="4" cols="50" placeholder="Введите сообщение"></textarea><br /><br />
+
+          <input type="submit" value="Отправить" />
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+      <p>© 2025 | Селиванов П.А. Беляев В.А. | ИСП-233</p>
+    </footer>
+  </body>
+</html>
